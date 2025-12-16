@@ -1,0 +1,35 @@
+// ============================================
+// .gitignore
+// ============================================
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output
+bin/
+dist/
+
+# Dependencies
+vendor/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+migrations/history.log
